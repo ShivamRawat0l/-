@@ -50,6 +50,7 @@ autocmd('LspAttach', {
 		vim.keymap.set("n", "gD", vim.lsp.buf.declaration, opts)
 		vim.keymap.set("n", "gd", vim.lsp.buf.definition, opts)
 		vim.keymap.set("n", "K", function() vim.lsp.buf.hover() end, opts)
+		vim.keymap.set("n", "<C-k>", function() vim.diagnostic.open_float() end, opts)
 		vim.keymap.set("n", "<leader>vd", function() vim.diagnostic.open_float() end, opts)
 		vim.keymap.set("n", "<leader>vrn", function() vim.lsp.buf.rename() end, opts)
 		vim.keymap.set("n", "[d", function() vim.diagnostic.goto_next() end, opts)
