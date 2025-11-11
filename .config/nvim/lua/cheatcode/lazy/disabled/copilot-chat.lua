@@ -14,7 +14,7 @@ return {
 			col = nil,
 		},
 		insert_at_end = true,
-		chat_autocomplete = false,
+		chat_autocomplete = true,
 		auto_insert_mode = true, -- See Configuration section for options
 		mappings = {
 			close = {
@@ -25,7 +25,8 @@ return {
 				end,
 			},
 			complete = {
-				insert = '<Nop>',
+				normal = '<Tab>',
+				insert = '<Tab>',
 				callback = function()
 					require('CopilotChat.completion').complete()
 				end,

@@ -48,7 +48,6 @@ vim.keymap.set("n", "VV", "<C-v>", { noremap = true, silent = true })
 
 --vim.keymap.set('n', '<leader>e', '<cmd>lua vim.diagnostic.open_float()<CR>',
 --{ noremap = true, silent = true })
-vim.keymap.set("n", "<C-=>", "<cmd>CopilotChatToggle<cr>")
 vim.keymap.set("i", "<Tab>", function()
 	if require('copilot.suggestion').is_visible() then
 		require('copilot.suggestion').accept()
